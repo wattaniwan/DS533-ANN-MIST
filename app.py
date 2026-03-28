@@ -4,7 +4,7 @@ import numpy as np
 import tensorflow as tf # Assuming 'model' is a TensorFlow/Keras model
 import os
 
-st.title("MNIST Digit Predictor")
+st.title("MNIST Digit Predictor :) ")
 st.write("Upload an image of a handwritten digit to get a prediction.")
 
 # Ensure the model is loaded (assuming 'model' is globally available or re-load it)
